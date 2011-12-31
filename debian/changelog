@@ -1,3 +1,9 @@
+python-defer (1.0.2-0ubuntu3) precise; urgency=low
+
+  * Rebuild to drop python2.6 dependencies.
+
+ -- Matthias Klose <doko@ubuntu.com>  Sat, 31 Dec 2011 02:09:30 +0000
+
 python-defer (1.0.2-0ubuntu2) natty; urgency=low
 
   * No-change rebuild to prefer python2.7.
