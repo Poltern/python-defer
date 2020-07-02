@@ -1,13 +1,20 @@
 #!/usr/bin/env python
 import os
+import re
 from setuptools import setup
+import sys
 
-import defer
+def read_version():
+    f= os.path.join(os.path.dirname(__file__), "defer", "version.py")
+    s=open(f).read()
+    ver = re.match("VERSION=\"(.*)\"", s).group(1)
+    return ver
 
+version = read_version()
 readme = open(os.path.join(os.path.dirname(__file__), "README")).read()
 
 setup(name="defer",
-      version=defer.__version__,
+      version=version,
       description="Simple framework for asynchronous programming",
       long_description=readme,
       author="Sebastian Heinlein",
@@ -24,5 +31,7 @@ setup(name="defer",
       packages=["defer"],
       test_suite="nose.collector",
       test_requires=["Nose"],
-      platforms = "posix")
+      platforms = "posix",
+      use_2to3=sys.version_info[0] >= 3,
+      )
 

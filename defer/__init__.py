@@ -65,7 +65,8 @@ __author__  = "Sebastian Heinlein <devel@glatzor.de>"
 __all__ = ("Deferred", "AlreadyCalledDeferred", "DeferredException",
            "defer", "inline_callbacks", "return_value")
 
-__version__ = "1.0.2"
+import version
+__version__ = version.VERSION
 
 from functools import wraps
 import sys
