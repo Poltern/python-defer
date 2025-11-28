@@ -1,3 +1,9 @@
+python-defer (1.0.6-2.1ubuntu2) resolute; urgency=medium
+
+  * No-change mass rebuild for Ubuntu 26.04 (LP: #2132257)
+
+ -- Sebastien Bacher <seb128@ubuntu.com>  Fri, 28 Nov 2025 22:30:50 +0100
+
 python-defer (1.0.6-2.1ubuntu1) jammy; urgency=medium
 
   * Run 2to3
